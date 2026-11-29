@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="806" height="518" viewBox="0 0 806 518">
+<title>Model 2: Modified SIR model · bifurcation</title>
+<defs><clipPath id="clip1"><path d="M60 14h730v466h-730Z"/></clipPath><clipPath id="clip2"><path d="M60 14h730v466h-730Z"/></clipPath></defs>
+<rect x="0" y="0" width="830" height="540" fill="#fbfcfd"/>
+<path d="M117.5 14L117.5 480M241.5 14L241.5 480M366.5 14L366.5 480M490.5 14L490.5 480M615.5 14L615.5 480M739.5 14L739.5 480M60 444.5L790 444.5M60 364.5L790 364.5M60 285.5L790 285.5M60 205.5L790 205.5M60 126.5L790 126.5M60 46.5L790 46.5" fill="none" stroke="#e6ebf0" stroke-width="1"/>
+<path d="M117.5 14L117.5 480" fill="none" stroke="#d4dbe3" stroke-width="1"/>
+<rect x="60.5" y="14.5" width="729" height="465" fill="none" stroke="#d4dbe3" stroke-width="1"/>
+<text x="116.54" y="492.58" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="middle">0</text>
+<text x="241.13" y="492.58" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="middle">1</text>
+<text x="365.72" y="492.58" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="middle">2</text>
+<text x="490.31" y="492.58" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="middle">3</text>
+<text x="614.9" y="492.58" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="middle">4</text>
+<text x="739.49" y="492.58" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="middle">5</text>
+<text x="54" y="447.65" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="end">2</text>
+<text x="54" y="368.11" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="end">4</text>
+<text x="54" y="288.58" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="end">6</text>
+<text x="54" y="209.05" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="end">8</text>
+<text x="54" y="129.52" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="end">10</text>
+<text x="54" y="49.98" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="11" fill="#677483" text-anchor="end">12</text>
+<text x="784" y="472.36" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="12" font-weight="600" fill="#3b4754" text-anchor="end">a</text>
+<text x="66" y="28.36" font-family='"IBM Plex Mono", ui-monospace, monospace' font-size="12" font-weight="600" fill="#3b4754">x</text>
+<g clip-path="url(#clip1)">
+<path d="M110.34 447.86L121.49 440.75M121.49 440.75L132.63 433.63M132.63 433.63L143.78 426.52M143.78 426.52L154.92 419.41M154.92 419.41L166.06 412.29M166.06 412.29L177.21 405.18M177.21 405.18L188.35 398.07M188.35 398.07L199.49 390.95M199.49 390.95L210.64 383.84M210.64 383.84L221.34 377.01M221.34 377.01L228.98 372.13M228.98 372.13L234.44 368.64M234.44 368.64L238.34 366.15M238.34 366.15L241.13 364.37M241.13 364.37L243.92 362.6M243.92 362.6L247.82 360.11M247.82 360.11L253.28 356.62M253.28 356.62L260.92 351.74M260.92 351.74L271.62 344.91M271.62 344.91L282.77 337.79M282.77 337.79L293.91 330.68M293.91 330.68L305.05 323.57M305.05 323.57L316.2 316.45M316.2 316.45L327.34 309.34M327.34 309.34L338.49 302.23M338.49 302.23L349.63 295.11M349.63 295.11L360.77 288M360.77 288L371.92 280.89M371.92 280.89L383.06 273.77M383.06 273.77L394.2 266.66M394.2 266.66L405.35 259.55M405.35 259.55L416.49 252.43M416.49 252.43L427.63 245.32M427.63 245.32L438.78 238.2M438.78 238.2L449.92 231.09M449.92 231.09L461.07 223.98M461.07 223.98L472.21 216.86M472.21 216.86L483.35 209.75M483.35 209.75L494.5 202.64M494.5 202.64L505.64 195.52M505.64 195.52L516.78 188.41M516.78 188.41L527.93 181.3M527.93 181.3L539.07 174.18M539.07 174.18L550.21 167.07M550.21 167.07L561.36 159.96M561.36 159.96L572.5 152.84M572.5 152.84L583.64 145.73M583.64 145.73L594.79 138.61M594.79 138.61L605.93 131.5M605.93 131.5L617.08 124.39M617.08 124.39L628.22 117.27M628.22 117.27L639.36 110.16M639.36 110.16L650.51 103.05M650.51 103.05L661.65 95.93M661.65 95.93L672.79 88.82M672.79 88.82L683.94 81.71M683.94 81.71L695.08 74.59M695.08 74.59L706.22 67.48M706.22 67.48L717.37 60.37M717.37 60.37L728.51 53.25M728.51 53.25L739.66 46.14" fill="none" stroke="#677483" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/>
+</g>
+<g clip-path="url(#clip2)">
+</g>
+</svg>
